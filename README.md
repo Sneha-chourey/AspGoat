@@ -37,6 +37,13 @@
   <a href="https://dotnet.microsoft.com/">
     <img src="https://img.shields.io/badge/.NET-Core-512BD4?style=flat-square&logo=dotnet" alt=".NET Core"/>
   </a>
+    <a href="https://portswigger.net/burp">
+    <img src="https://img.shields.io/badge/burpsuite-FF6633?style=flat-square&logo=burpsuite&logoColor=white" alt="BurpSuite"/>
+  </a>
+  <a href="https://portswigger.net/burp">
+    <img src="https://img.shields.io/badge/proxy-000000?style=flat-square&logoColor=white" alt="Proxy"/>
+  </a>
+
 </p>---
 
 ## 📖 About AspGoat
